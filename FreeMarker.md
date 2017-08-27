@@ -585,3 +585,11 @@ nested指令：
 <@border >表格中的内容！</@border>
  
 欧阳鸿：宏指令中，有没有类似于方法的返回值?
+
+
+支持 JSON
+FreeMarker 内置 JSON 支持。 比方说你有以下的 JSON 存储到变量命名 user 的字符串中。
+{ 'firstName': 'John', 'lastName': 'Smith', 'age': 25, 'address': { 'streetAddress': '21 2nd Street', 'city': 'New York', 'state': 'NY', 'postalCode': 10021 }} 
+使用 ?eval 将从字符串转换为一个 JSON 对象，然后像其他数据一样在表达式中使用。
+<#assign user = user?eval> 
+User: ${user.firstName}, ${user.address.city} 
