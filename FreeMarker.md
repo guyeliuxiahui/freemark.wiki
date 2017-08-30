@@ -17,40 +17,43 @@ FreeMarker 是一款模板引擎：基于模板和数据生成输出文本的通
 
   http://www.cnblogs.com/JealousGirl/p/6914122.html
 
-1取简单数据类型数据
-使用EL表达式。
-${hello}
+>	1. 取简单数据类型数据
+	使用EL表达式。
+	${hello}
 
-2包装数据类型
-模板：
-<html>
-<head>
+>	2. 包装数据类型
+	模板：
+	<html>
+	<head>
 	<title>${title}</title>
-</head>
-<body>
-	<label>学号：</label>${student.id}<br>
-	<label>姓名：</label>${student.name}<br>
-	<label>住址：</label>${student.address}<br>
+	</head>
+	<body>
+		<label>学号：</label>${student.id}<br>
+		<label>姓名：</label>${student.name}<br>
+		<label>住址：</label>${student.address}<br>
 </body>
 </html>
 
-3历遍集合/数组
-List<Person> persons = new ArrayList<Person>();
-省略….
 
-页面中内容
 
-<#list persons as p>
-${p.id}/${p.name}
-</#list>
+>	3历遍集合/数组
+>	List<Person> persons = new ArrayList<Person>();
+>	省略….
 
-4获得当前迭代的索引
-List<Person> list = new ArrayList<Person>();
+>	页面中内容
 
-获取当前选代的索引:<br/>
-<#list persons as p>
-	${p_index}
-</#list>
+>	<#list persons as p>
+>	${p.id}/${p.name}
+>	</#list>
+
+>	4获得当前迭代的索引
+>	List<Person> list = new ArrayList<Person>();
+>	获取当前选代的索引:<br/>
+>	<#list persons as p>
+>		${p_index}
+>	</#list>
+
+
 
 5模板中判断条件
 <#if 判断条件>
