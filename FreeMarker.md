@@ -17,4 +17,5 @@ FreeMarker 是一款模板引擎：基于模板和数据生成输出文本的通
 
   http://www.cnblogs.com/JealousGirl/p/6914122.html
 
+## Freemarker优点
 学习成本低 mvc分层 功能强大 宏
